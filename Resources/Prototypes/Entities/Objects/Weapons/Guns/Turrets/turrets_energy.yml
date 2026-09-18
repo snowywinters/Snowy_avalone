@@ -147,7 +147,7 @@
   suffix: AI, Silicon
   components:
   - type: AccessReader
-    access: [["StationAi"], ["ResearchDirector"]]
+    access: [["StationAi"]] #DeltaV removed (, ["ResearchDirector"])
   - type: StationAiTurret
   - type: TurretTargetSettings
     exemptAccessLevels:

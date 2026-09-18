@@ -173,7 +173,7 @@
   suffix: AI, Silicon
   components:
   - type: AccessReader
-    access: [["StationAi"], ["ResearchDirector"]]
+    access: [["StationAi"]] #DeltaV Removed (, ["ResearchDirector"])
   - type: ContainerFill
     containers:
       board:
@@ -188,8 +188,8 @@
     - BasicSilicon
     - Borg
   - type: DeployableTurretController
-    accessGroups:
-    - Silicon
+   # accessGroups:  #DeltaV removed
+   # - Silicon  #DeltaV removed
     accessLevels:
     - BasicSilicon
     - Borg
