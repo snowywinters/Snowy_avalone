@@ -190,3 +190,27 @@
     Radiation: 0.5
     Caustic: 0.5
     Cold: 0.8 # DeltaV - Cold res
+
+- type: damageModifierSet
+  id: Turretdeployed
+  coefficients:
+    Blunt: 0.6
+    Slash: 0.5
+    Piercing: 0.6
+    Heat: 0.5
+    Shock: 1.2
+    Structural: 0.8
+
+- type: damageModifierSet
+  id: Turretretracted
+  coefficients:
+    Blunt: 0.3
+    Slash: 0.3
+    Piercing: 0.3
+    Heat: 0.3
+    Structural: 0.3
+  flatReductions:
+    Blunt: 5
+    Slash: 5
+    Heat: 5
+

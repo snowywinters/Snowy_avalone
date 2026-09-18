@@ -73,6 +73,9 @@
           False: { visible: true }
   - type: HTN
     enabled: false
+    blackboard:
+      RotateSpeed: !type:Single
+        5.141
   - type: StationAiWhitelist
   - type: NpcFactionMember
     factions:
@@ -87,8 +90,8 @@
     - proto: BulletEnergyTurretLaser
       fireCost: 100
   - type: DeployableTurret
-    retractedDamageModifierSetId: Metallic
-    deployedDamageModifierSetId: FlimsyMetallic
+    retractedDamageModifierSetId: Turretretracted #DeltaV was (Metallic)
+    deployedDamageModifierSetId: Turretdeployed #DeltaV was (FlimsyMetallic)
   - type: Damageable
     damageModifierSet: Metallic
   - type: Repairable
